@@ -1,0 +1,11 @@
+{
+  "scanner": "CYBERDUDEBIVASH Cloud Sentinel",
+  "timestamp": "2026-01-13 23:39:39 IST",
+  "results": {
+    "aws_s3_public": [
+      {
+        "error": "An error occurred (InvalidAccessKeyId) when calling the ListBuckets operation: The AWS Access Key Id you provided does not exist in our records."
+      }
+    ]
+  }
+}

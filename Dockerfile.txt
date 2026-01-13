@@ -1,0 +1,21 @@
+
+#### Dockerfile (Instant Deploy)
+```dockerfile
+# Dockerfile
+# Copyright © 2026 Cyberdudebivash Authority
+
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY main.py .
+
+# Run as non-root user (zero-trust)
+RUN useradd -m scanneruser
+USER scanneruser
+
+ENTRYPOINT ["python", "main.py"]
+CMD ["--help"]
